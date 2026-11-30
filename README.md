@@ -25,7 +25,21 @@ No approval by Valve/Steam or mod authors is implied.
 The application does not automatically determine a correct mod order or repair all
 mod conflicts. Opening Home performs discovery; content analysis starts on request.
 
-## v1.0.5 improvements
+## v1.0.6 improvements
+
+- Game Settings Editor support for inspected ETS2/ATS 1.62 definitions, retaining 1.61.
+- Semantic SII/SUI definition comparison and potentially outdated mod evidence.
+- Safe refresh/rebase of compatible explicit settings after game updates, with
+  incompatible or uncertain intentions kept for manual review.
+- Confirmed new editable settings, separate read-only schema diagnostics and
+  reviewed regeneration of existing settings mods.
+- One initial instruction, with actual context and progress during discovery.
+
+Compatibility depends on readable definitions and verified field identity; this
+does not guarantee future releases or every third-party mod combination.
+See the [v1.0.6 release notes](RELEASE_NOTES_v1.0.6.md).
+
+## Retained v1.0.5 improvements
 
 Set **Home → Game Data Folder** to the ETS2 or ATS directory that contains
 your relocated profiles, mods, saves and settings. Keep **Game installation**
@@ -48,7 +62,8 @@ See the [v1.0.5 release notes](RELEASE_NOTES_v1.0.5.md).
 - Clearer inputs, individual descriptions, collapsed file groups, distinct Reset
   and Use vanilla actions, and readable live theme-aware tooltips.
 
-The stock settings catalog targets the inspected ETS2/ATS **1.61 family**.
+The stock settings catalog retains the inspected ETS2/ATS **1.61 family**;
+v1.0.6 also supports the inspected **1.62** definitions.
 The publisher confirmed one tested ETS2 settings workflow; this is not exhaustive
 settings, mod collection, ATS gameplay, Cloud or rollback acceptance.
 See the [v1.0.4 release notes](RELEASE_NOTES_v1.0.4.md).
@@ -142,7 +157,7 @@ ETS2 and ATS have separate game/profile contexts, local mod folders and Workshop
 AppIDs. Local and native Steam Cloud profiles are supported; cloud data must resolve
 to the correct physical profile rather than merely a same-named local copy.
 
-Development and verification have used **ETS2 1.61** and **ATS 1.61** installations.
+Development and verification have used **ETS2/ATS 1.61 and 1.62** definitions.
 Coverage varies by game and operation; no universal version/mod-pack compatibility
 is promised. The screenshots identify the actual installed ETS2 build.
 
