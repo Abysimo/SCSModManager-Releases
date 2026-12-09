@@ -89,3 +89,27 @@ obligations. The first-party license does not restrict those rights.
 Games, DLC, original game archives and users' mods are not included. Their names
 and formats are references, not a grant over their intellectual property. The
 product artwork is not licensed by these third-party code notices.
+
+5. Archive reader dependencies
+------------------------------
+SharpZipLib 1.4.2 is used under MIT. Its copyright and license are reproduced
+in licenses/SharpZipLib-LICENSE.txt.
+
+SXC Toolset 1.23.12.24 is a separate work by Madman. The executable contains its
+unchanged original archive, including all original files. The original disclaimer
+and redistribution terms are also available in licenses/SXC-LICENSE.txt.
+Original publication: https://forum.scssoft.com/viewtopic.php?t=276948
+
+The bundled Universal SCS Extractor helper is a path-listing build derived from
+version 1.0.0 by LyonzyiLeonid5 and contributors. SCS Mod Manager runs it as a
+separate process and verifies candidate addresses using its own archive reader.
+This build omits the upstream GPLv3 Python GDeflate module, GUI and community
+network access. The helper is distributed under GPL v2.0, reproduced in
+licenses/UniversalSCSExtractor-GPL-2.0.txt. Its rights remain independent of
+the application license.
+
+The matching modified helper source and build instructions accompany this release
+as UniversalSCSExtractor-source.tar.gz on the same release download page.
+Python 3.14.3 and PyInstaller 6.22.3 notices, including the PyInstaller bootloader
+exception, are supplied under licenses/UniversalSCSExtractor-*-LICENSE.txt.
+Upstream: https://github.com/LyonzyiLeonid5/Universal-SCS-Extractor/releases/tag/1.0.0

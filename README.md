@@ -25,7 +25,15 @@ No approval by Valve/Steam or mod authors is implied.
 The application does not automatically determine a correct mod order or repair all
 mod conflicts. Opening Home performs discovery; content analysis starts on request.
 
-## v1.0.6 improvements
+## v1.0.7 improvements
+
+- Read supported AEM archives and recover more paths from partial HashFS catalogs.
+- Improve ZIP integrity checks and decoding of supported definitions.
+- Correct HashFS v2 size handling and support more addressed texture reads.
+
+See the [v1.0.7 release notes](RELEASE_NOTES_v1.0.7.md).
+
+## Retained v1.0.6 improvements
 
 - Game Settings Editor support for inspected ETS2/ATS 1.62 definitions, retaining 1.61.
 - Semantic SII/SUI definition comparison and potentially outdated mod evidence.
